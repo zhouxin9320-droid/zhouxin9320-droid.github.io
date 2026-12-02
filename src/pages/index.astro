@@ -1,0 +1,26 @@
+---
+import Shell from '../layouts/Shell.astro';
+import Diagram from '../layouts/Diagram.astro';
+import { essays } from '../essays';
+const base = import.meta.env.BASE_URL;
+---
+<Shell title="Amanda Zhou · User Research" description="Field notes and essays on how people use mobile technology across markets.">
+<div class="wrap">
+<section class="hero">
+<div class="eyebrow"><span></span> USER RESEARCH PORTFOLIO</div>
+<h1>How people use mobile<br class="desktop"/> technology <em>across markets.</em></h1>
+<p>I’m Amanda Zhou, a user research lead. I write about what I learn in the field, how it changes product decisions, and how research teams can use AI without losing sight of the evidence.</p>
+<a class="button" href="#writing">Read selected writing</a>
+</section>
+<section id="writing" class="writing">
+<div class="section-head"><h2>Selected writing</h2><span>Field observations and methods</span></div>
+<div class="grid">
+{essays.map(e => <article><a class="card" href={base+'essays/'+e.slug+'/'}>
+<div class="art"><Diagram kind={e.art}/></div>
+<div class="card-body"><span class="eyebrow">{e.type}</span><h3>{e.title}</h3><p>{e.description}</p><span class="read">Read essay</span></div>
+</a></article>)}
+</div>
+</section>
+<section id="about" class="about"><div><div class="eyebrow">ABOUT</div><h2>Amanda Zhou</h2></div><div><p>I lead software user research for mobile products. My work spans field research across markets including India and Kenya, human factors, and measuring the experience after launch.</p><p>I’m interested in where assumptions break when products travel, and in making the evidence behind research findings easier to inspect.</p></div></section>
+</div>
+</Shell>
