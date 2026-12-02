@@ -1,0 +1,24 @@
+---
+const { kind } = Astro.props;
+---
+{kind === 'sound' ? (
+<svg viewBox="0 0 340 174" role="img" aria-label="Two waveforms show the difference between voice with ambient sound and isolated voice">
+<rect width="340" height="174" fill="#ddebe4"/>
+<g stroke="#a8bfb4" stroke-width="1"><path d="M22 61H318M22 127H318"/></g>
+<g fill="none" stroke="#206353" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 61l8 -4 8 9 8 -12 8 7 8 -4 8 14 8 -28 8 22 8 -5 8 2 8 -9 8 17 8 -12 8 2 8 12 8 -30 8 33 8 -17 8 7 8 -5 8 5 8 -13 8 14 8 -16 8 21 8 -17 8 12 8 -8 8 5 8 -6 8 10 8 -12 8 7 8 -4 8 6 8 -4"/><path d="M22 127h48l8 -18 8 20 8 -2h48l8 10 8 -27 8 32 8 -15h40l8 -10 8 13 8 -3h80"/></g>
+<g fill="#244c42" font-size="12" font-family="system-ui"><text x="22" y="28">Voice + surroundings</text><text x="22" y="101">Voice alone</text></g>
+</svg>
+) : kind === 'steps' ? (
+<svg viewBox="0 0 340 174" role="img" aria-label="Three questions: what improves, what might break, and when to install">
+<rect width="340" height="174" fill="#f0e7d9"/>
+<g fill="#fff9ee" stroke="#c9a88c"><rect x="24" y="23" width="202" height="38" rx="4"/><rect x="61" y="68" width="202" height="38" rx="4"/><rect x="99" y="113" width="202" height="38" rx="4"/></g>
+<g fill="#68462f" font-size="13" font-family="system-ui"><text x="40" y="47">What improves?</text><text x="77" y="92">What might break?</text><text x="115" y="137">When should I install?</text></g>
+</svg>
+) : (
+<svg viewBox="0 0 340 174" role="img" aria-label="A transcript and summary are connected in both directions to check support and omissions">
+<rect width="340" height="174" fill="#dfe7f1"/>
+<g fill="#f7faff" stroke="#a3b5cc"><rect x="24" y="39" width="104" height="96" rx="5"/><rect x="212" y="39" width="104" height="96" rx="5"/></g>
+<g fill="#374d6c" font-size="13" font-family="system-ui"><text x="43" y="65">Transcript</text><text x="235" y="65">Summary</text></g>
+<g stroke="#5275a1" stroke-width="2" fill="none"><path d="M41 83h69m-69 13h69m-69 13h50m138-26h70m-70 13h52m-132-13h42l-6-6m6 6-6 6m6 17h-42l6-6m-6 6 6 6"/></g>
+</svg>
+)}
